@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="bezeru-core.css" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="bezeru-system.css" />
-  <script src="i18n.js" defer></script>
+  <script src="i18n.js?v=20261222" defer></script>
   <script src="script.js?v=cookie-consent-20260606" defer></script>
   <link rel="icon" type="image/png" href="/apple-touch-icon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -28,6 +28,10 @@
   <link rel="stylesheet" href="/bezeru-mobile.css">
   <style>
   </style>
+  <!-- Museum design: keep these three lines last in the head -->
+  <script>try{if(Date.now()-sessionStorage.getItem("mzDot")<6000)document.documentElement.classList.add("mz-arrive");sessionStorage.removeItem("mzDot")}catch(e){}</script>
+  <link rel="stylesheet" href="/museum/museum.css?v=20261222">
+  <script src="/museum/museum.js?v=20261222" defer></script>
 </head>
 
 <body data-page="about">
@@ -174,20 +178,23 @@
 <!-- ABOUT CONTENT -->
   
   <main>
-    <section class="section">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-photo">
-            <img src="images/yousef.jpg" alt="Yousef Qubain portrait" loading="lazy" decoding="async" width="800" height="1000" />
-          </div>
-          <div class="about-card">
-            <h1>About BEZERU</h1>
-            <p>BEZERU began as a curiosity, and it grew into a safe space to talk about watches in a more honest way. Not just specs or status, but the things collectors actually live with: design, fit, culture, and long-term value.</p>
-            <p>My name is Yousef Qubain. My interests sit at the intersection of independent brands, modern releases, and vintage context, especially the way culture can quietly influence watch design and taste around the world. BEZERU exists to explore those connections, highlight underdogs, and explain why certain watches matter beyond marketing.</p>
-            <p>My relationship with watches started early. My great-grandfather was a watch retailer across the Middle East, and growing up in a culture that values tradition and history, I heard about his journeys through Europe, especially Switzerland, where he would travel to source exceptional pieces. I first heard these stories through my grandmother, and the passion he had for watches stayed with me. Over time, that became my own curiosity and ambition.</p>
-            <p>Later, I interned at Richemont, home to some of the most respected watch maisons in the world. Seeing the industry from the inside made everything feel more real. It reminded me that behind every watch is a chain of people, decisions, and details, and that the best pieces carry more than branding. They carry intention, craft, and a kind of meaning you only notice when you slow down.</p>
-            <p>That is the spirit behind BEZERU.</p>
-          </div>
+    <section class="mz-about">
+      <i class="mz-an" aria-hidden="true"></i>
+      <div>
+        <span class="mz-eyebrow">About BEZERU</span>
+        <h1>It started with a watch seller in the family.</h1>
+        <p class="lead">My relationship with watches started early. My great-grandfather was a watch retailer across the Middle East, and growing up in a culture that values tradition and history, I heard about his journeys through Europe, especially Switzerland, where he would travel to source exceptional pieces. I first heard these stories through my grandmother, and the passion he had for watches stayed with me. Over time, that became my own curiosity and ambition.</p>
+      </div>
+      <div class="two">
+        <img src="images/yousef.jpg" alt="Yousef Qubain portrait" loading="lazy" decoding="async" width="800" height="1000" />
+        <div>
+          <p>BEZERU began as a curiosity, and it grew into a safe space to talk about watches in a more honest way. Not just specs or status, but the things collectors actually live with: design, fit, culture, and long-term value.</p>
+          <p>My name is Yousef Qubain. My interests sit at the intersection of independent brands, modern releases, and vintage context, especially the way culture can quietly influence watch design and taste around the world. BEZERU exists to explore those connections, highlight underdogs, and explain why certain watches matter beyond marketing.</p>
+          <p>Later, I interned at Richemont, home to some of the most respected watch maisons in the world. Seeing the industry from the inside made everything feel more real. It reminded me that behind every watch is a chain of people, decisions, and details, and that the best pieces carry more than branding. They carry intention, craft, and a kind of meaning you only notice when you slow down.</p>
+          <p>That is the spirit behind BEZERU.</p>
+          <h2>Why the dot</h2>
+          <p>It is the red centre of the BEZERU clock, the one point everything turns around. On this site, it goes wherever the story is.</p>
+          <div class="mz-row"><a class="mz-btn" href="/articles.html">Explore the archive</a><a class="mz-btn line" href="/ai-watch-concierge.html">Start the Concierge</a></div>
         </div>
       </div>
     </section>

@@ -83,6 +83,12 @@
   };
 
   const STATIC_TEXT_AR = {
+    "A calmer editorial lens on modern watch culture.": "نظرة أهدأ إلى ثقافة الساعات اليوم.",
+    "Design, wearability, and collecting context, written with clarity, not hype.": "التصميم وراحة الارتداء وسياق الاقتناء، بكتابة واضحة بعيدًا عن الضجيج.",
+    "Explore the archive": "استكشف الأرشيف",
+    "Start the Concierge": "ابدأ مع المستشار",
+    "It started with a watch seller in the family.": "بدأت الحكاية بتاجر ساعات في العائلة.",
+    "Why the dot": "لماذا النقطة؟",
     "Home": "الرئيسية", "About": "من نحن", "Read": "اقرأ", "Latest": "الأحدث", "Design": "التصميم", "Guides": "أدلة",
     "Vintage": "فينتج", "Types": "الأنواع", "Dress": "رسمي", "Diver": "غواص", "Chronograph": "كرونوغراف", "Travel": "سفر",
     "Complications": "تعقيدات", "Brands": "العلامات", "Shop": "المتجر", "Articles": "المقالات", "All stories": "جميع المقالات",
